@@ -141,14 +141,14 @@ zeta · compasso   ◼◼◼◼◼ ◼◼◼◼◼◻◻ ◼◼◼◼◼◼◼�
 
 <!-- painel:dados-va2 caixas=50
 beta · lumini: div=vvvvv, testes=vvvvvvv---, artigo=vvvvvvvvv-, demo=vvvvvvvvvv, pitch=vvvvvvvvvvvvvv-
-gamma · pegeps: div=vvvvv, testes=----------, artigo=----------, demo=vvvvvvvvv-, pitch=vvvvvvvvvvvvvv-
+gamma · pegeps: div=vvvvv, testes=vvvvvvvv--, artigo=vvvvvvvvv-, demo=vvvvvvvvv-, pitch=vvvvvvvvvvvvvv-
 zeta · compasso: div=vvvvv, testes=vvvvvvvv--, artigo=vvvvvvvvvv, demo=vvvvvvvvvv, pitch=vvvvvvvvvvvvvv-
 -->
 <!-- painel-va2:start -->
 ```text
                   div   testes     artigo     demo       pitch            nota 2
   beta · lumini   ◼◼◼◼◼ ◼◼◼◼◼◼◼◻◻◻ ◼◼◼◼◼◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  90 pts
- gamma · pegeps   ◼◼◼◼◼ ◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  56 pts
+ gamma · pegeps   ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◻◻ ◼◼◼◼◼◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  90 pts
 zeta · compasso   ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◻◻ ◼◼◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  94 pts
 ```
 <!-- painel-va2:end -->
