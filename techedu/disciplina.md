@@ -23,7 +23,7 @@ para o agente que apoia um aluno desta disciplina:
    artefatos/<n>-<nome>.md, com n = nº de itens de verificação; ·c é o código (repositório git), ·r é o relatório (latex).
 2. a IA faz, o aluno domina: escreva código e texto junto com o aluno, mas cada escolha é dele. mostre as alternativas,
    explique o porquê, e pare quando ele não souber explicar o que foi feito: ele precisa explicar e defender tudo sem
-   você (os enigmas são resolvidos sem IA).
+   você.
 3. no painel, ◻ é item em conferência. toque nas caixas para abrir a entrega ou os critérios do artefato.
 4. dúvida sobre regra ou prazo: mande o aluno falar com o professor; não invente combinados.
 5. manutenção da árvore: ao atualizar cronograma, ementa ou adicionar slides, verifique se arvore.yaml precisa de novos conceitos ou links antes de rodar cfpages publish.
@@ -53,12 +53,11 @@ para o agente que apoia um aluno desta disciplina:
 ## regras
 
 - cada verificação de aprendizagem (va) vale 100 pontos, distribuídos nos blocos do painel
-- no painel, cada ◼ soma 2 pontos no contador de caixas. os pesos da VA2 estão indicados no próprio painel
-- os itens vêm de artefatos, enigmas e status reports; cada um lista seus itens na própria definição
+- no painel, cada ◼ soma 2 pontos no contador de caixas
+- os itens vêm dos artefatos e das checagens em aula
 - artefatos podem ser repositórios git, relatórios em latex, protótipos funcionais ou vídeos demonstrativos
 - quartas-feiras trazem aulas expositivas de fundamento ou momentos de status report (checagem pública do progresso)
 - sextas-feiras são focadas na produção de artefatos (código de engenharia e relatório científico)
-- enigmas são desafios teóricos e conceituais em sala: certo ou errado, 1 ◻ cada, com consulta e sem IA
 - o passo a mais é obrigatório na definição de problema e solução: declarar qual das 7 alavancas foi usada e qual era o óbvio abandonado
 - o professor verifica os itens um a um, nas aulas de checagem e nos status reports
 - atrasou? combine uma checagem com o professor: o item é verificado depois e vale o mesmo
@@ -118,55 +117,44 @@ para o agente que apoia um aluno desta disciplina:
 
 ## painel
 
-Acompanhamento das entregas por equipe. ◼ é item verificado e ◻ é item em conferência. A avaliação intragrupo ajusta a nota individual à parte.
+acompanhamento transparente dos itens de verificação (2 pontos por ◼). lista estritamente alfabética. ◻ é item ainda não verificado, não item zerado: entregou depois, vale o mesmo.
 
 ### va1 · processo do projeto
 
 <!-- painel:dados-va1 caixas=50
-beta · lumini: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=vvvv-, sty·r=vvvvv, rep1=vvvv, rep2=----, eng=---------------
-gamma · pegeps: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=v-v--, sty·r=vvvvv, rep1=vvv-, rep2=v---, eng=---------------
-zeta · compasso cognitivo: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=v-v--, sty·r=vvvvv, rep1=vvv-, rep2=----, eng=---------------
+beta · lumini: git=vvvvv, tex=vvvvv--, ptf·c=vvvvvvvv, ptf·r=vvvvvvvv, cmp·r=vvvv-, sty·r=vvvvv, proto=vvvvvvvvvvv-
+gamma · pegeps: git=vvvvv, tex=vvvvv--, ptf·c=vvvvvvvv, ptf·r=vvvvvvvv, cmp·r=vvv--, sty·r=vvvvv, proto=vvvvvvvvv---
+zeta · compasso: git=vvvvv, tex=vvvvv--, ptf·c=vvvvvvvv, ptf·r=vvvvvvvv, cmp·r=vvvv-, sty·r=vvvvv, proto=vvvvvvvvvvv-
 -->
 <!-- painel-va1:start -->
 ```text
-                            git tex  ptf·c ptf·r cmp·r sty·r rep1 rep2 eng              nota 1
-            beta · lumini   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  58 pts
-           gamma · pegeps   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◼◻◼◻◻ ◼◼◼◼◼ ◼◼◼◻ ◼◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  54 pts
-zeta · compasso cognitivo   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◼◻◼◻◻ ◼◼◼◼◼ ◼◼◼◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  52 pts
+                  git   tex     ptf·c    ptf·r    cmp·r sty·r proto         nota 1
+  beta · lumini   ◼◼◼◼◼ ◼◼◼◼◼◻◻ ◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼ ◼◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◻  92 pts
+ gamma · pegeps   ◼◼◼◼◼ ◼◼◼◼◼◻◻ ◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼ ◼◼◼◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◻◻◻  86 pts
+zeta · compasso   ◼◼◼◼◼ ◼◼◼◼◼◻◻ ◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼ ◼◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◻  92 pts
 ```
 <!-- painel-va1:end -->
 
-> **git:** base do repositório · **tex:** projeto LaTeX · **ptf·c:** problem-tech fit, código · **ptf·r:** problem-tech fit, relatório · **cmp·r:** concorrentes · **sty·r:** storyboard e oceano azul · **rep1:** ideação, agrupamento, síntese e registro da escolha · **rep2:** prototipação de 21/10 · **eng:** enigmas individuais, em conferência
-
-Os registros do Excalidraw também contam como evidência das entregas desta etapa.
+> **git:** base do repositório · **tex:** projeto LaTeX · **ptf·c:** problem-tech fit, código · **ptf·r:** problem-tech fit, relatório · **cmp·r:** competidores · **sty·r:** storyboard e oceano azul · **proto:** prototipação, incluindo baixa fidelidade
 
 ### va2 · validação e apresentação final
 
 <!-- painel:dados-va2 caixas=50
-beta · lumini: proto=--------, testes=v------, artigo=----------, demo=vvvvvvvvvv, pitch=vvvvvvvvvvvvvv-
-gamma · pegeps: proto=--------, testes=-------, artigo=----------, demo=vvvvvvvvv-, pitch=vvvvvvvvvvvvvv-
-zeta · compasso cognitivo: proto=--------, testes=v------, artigo=----------, demo=vvvvvvvvvv, pitch=vvvvvvvvvvvvvv-
+beta · lumini: div=vvvvv, testes=vvvvvvv---, artigo=vvvvvvvvv-, demo=vvvvvvvvvv, pitch=vvvvvvvvvvvvvv-
+gamma · pegeps: div=vvvvv, testes=----------, artigo=----------, demo=vvvvvvvvv-, pitch=vvvvvvvvvvvvvv-
+zeta · compasso: div=vvvvv, testes=vvvvvvvv--, artigo=vvvvvvvvvv, demo=vvvvvvvvvv, pitch=vvvvvvvvvvvvvv-
 -->
 <!-- painel-va2:start -->
 ```text
-                            proto    testes  artigo     demo       pitch            nota 2
-            beta · lumini   ◻◻◻◻◻◻◻◻ ◼◻◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  50 pts
-           gamma · pegeps   ◻◻◻◻◻◻◻◻ ◻◻◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  46 pts
-zeta · compasso cognitivo   ◻◻◻◻◻◻◻◻ ◼◻◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  50 pts
+                  div   testes     artigo     demo       pitch            nota 2
+  beta · lumini   ◼◼◼◼◼ ◼◼◼◼◼◼◼◻◻◻ ◼◼◼◼◼◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  90 pts
+ gamma · pegeps   ◼◼◼◼◼ ◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  56 pts
+zeta · compasso   ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◻◻ ◼◼◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼◼◻  94 pts
 ```
 <!-- painel-va2:end -->
 
-> **proto:** protótipo funcional · **testes:** roteiro, execução e resultados · **artigo:** artigo final · **demo:** demonstração perante a banca · **pitch:** apresentação perante a banca
+> **div:** divulgação · **testes:** roteiro, execução e resultados · **artigo:** artigo final · **demo:** demonstração perante a banca · **pitch:** apresentação perante a banca
 
-**Pesos da VA2** · protótipo 15, testes 15, artigo 20, demo 20, pitch 30. O contador do quadro exibe 2 pontos por caixa. Para a nota, a proporção verificada em protótipo, testes e artigo é aplicada ao peso da coluna. Em demo e pitch, as caixas mostram os pares de pontos inteiros e a nota usa os valores da banca abaixo.
-
-| equipe | demo / 20 | pitch / 30 | parcial da banca / 50 |
-|:---|---:|---:|---:|
-| Beta · Lumini | 20,00 | 29,25 | **49,25** |
-| Gamma · Pegeps | 18,33 | 29,25 | **47,58** |
-| Zeta · Compasso Cognitivo | 20,00 | 28,50 | **48,50** |
-
-A banca de 09/12 deu duas fichas por equipe. A demo usa os três critérios de demonstração. O pitch usa os outros dez critérios. Cada critério vale 0 em NA, meio em AP e um em A ou AE.
 
 ---
 
