@@ -123,20 +123,22 @@ Acompanhamento das entregas por equipe. ◼ é item verificado e ◻ é item em 
 ### va1 · processo do projeto
 
 <!-- painel:dados-va1 caixas=50
-beta · lumini: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=vvvv-, sty·r=-----, rep1=----, rep2=----, eng=---------------
-gamma · pegeps: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-zeta · compasso cognitivo: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
+beta · lumini: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=vvvv-, sty·r=vvvvv, rep1=vvvv, rep2=----, eng=---------------
+gamma · pegeps: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=v-v--, sty·r=vvvvv, rep1=vvv-, rep2=v---, eng=---------------
+zeta · compasso cognitivo: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=v-v--, sty·r=vvvvv, rep1=vvv-, rep2=----, eng=---------------
 -->
 <!-- painel-va1:start -->
 ```text
                             git tex  ptf·c ptf·r cmp·r sty·r rep1 rep2 eng              nota 1
-            beta · lumini   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  40 pts
-           gamma · pegeps   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-zeta · compasso cognitivo   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
+            beta · lumini   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  58 pts
+           gamma · pegeps   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◼◻◼◻◻ ◼◼◼◼◼ ◼◼◼◻ ◼◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  54 pts
+zeta · compasso cognitivo   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◼◻◼◻◻ ◼◼◼◼◼ ◼◼◼◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  52 pts
 ```
 <!-- painel-va1:end -->
 
-> **git:** base do repositório · **tex:** projeto LaTeX · **ptf·c:** problem-tech fit, código · **ptf·r:** problem-tech fit, relatório · **cmp·r:** concorrentes · **sty·r:** storyboard e oceano azul · **rep1:** acompanhamento do processo · **rep2:** prototipação de 21/10 · **eng:** enigmas individuais, em conferência
+> **git:** base do repositório · **tex:** projeto LaTeX · **ptf·c:** problem-tech fit, código · **ptf·r:** problem-tech fit, relatório · **cmp·r:** concorrentes · **sty·r:** storyboard e oceano azul · **rep1:** ideação, agrupamento, síntese e registro da escolha · **rep2:** prototipação de 21/10 · **eng:** enigmas individuais, em conferência
+
+Os registros do Excalidraw também contam como evidência das entregas desta etapa.
 
 ### va2 · validação e apresentação final
 
