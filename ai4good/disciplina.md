@@ -126,7 +126,6 @@ edson: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=-----
 gian: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=-------------
 rayane: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=-------------
 thiago b.: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=-------------
-thiago m.: git=---, tex=----, mlp·c=-----, mlp·p=-----, arq·c=-----, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=-------------
 vinicius: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=-------------
 -->
 <!-- painel-va1:start -->
@@ -142,7 +141,6 @@ vinicius: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=--
      gian   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  44 pts
    rayane   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  54 pts
 thiago b.   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  54 pts
-thiago m.   ◻◻◻ ◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  00 pts
  vinicius   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  34 pts
 ```
 <!-- painel-va1:end -->
@@ -150,34 +148,32 @@ thiago m.   ◻◻◻ ◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻�
 > **git:** base git repo · **tex:** latex project · **mlp·c:** mlp git repo · **mlp·p:** mlp tech report · **arq·c:** arquitetura git repo · **arq·p:** arquitetura tech report · **arn·c:** arena git repo · **arn·p:** arena tech report · **enigmas:** 13 investigações em sala
 
 <!-- painel:dados-va2
-albérico: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=-----, pitch=------------
-andreza: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=-----, pitch=------------
-artur: brw=vvv, cmp=---, tec=---, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=-----, pitch=------------
-carlos: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=-----, pitch=------------
-cauã: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=-----, pitch=------------
-davi: brw=vvv, cmp=vvv, tec=---, flx=---, exp=---, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=-----, pitch=------------
-edson: brw=vvv, cmp=vvv, tec=vvv, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=-----, pitch=------------
-gian: brw=---, cmp=---, tec=---, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=-----, pitch=------------
-rayane: brw=vvv, cmp=---, tec=---, flx=---, exp=---, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=-----, pitch=------------
-thiago b.: brw=vvv, cmp=vvv, tec=---, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=-----, pitch=------------
-thiago m.: brw=---, cmp=---, tec=---, flx=---, exp=---, sem1=----, sem2=----, sem3=----, artigo=------, demo=-----, pitch=------------
-vinicius: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=-----, pitch=------------
+albérico: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvvv--
+andreza: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
+artur: brw=vvv, cmp=---, tec=---, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvvvv-
+carlos: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
+cauã: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvvv--
+davi: brw=vvv, cmp=vvv, tec=---, flx=---, exp=---, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
+edson: brw=vvv, cmp=vvv, tec=vvv, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvvv--
+gian: brw=---, cmp=---, tec=---, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvv---
+rayane: brw=vvv, cmp=---, tec=---, flx=---, exp=---, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
+thiago b.: brw=vvv, cmp=vvv, tec=---, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvvvv-
+vinicius: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvvvv-
 -->
 <!-- painel-va2:start -->
 ```text
             brw cmp tec flx exp sem1 sem2 sem3 artigo demo  pitch         nota 2
- albérico   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  38 pts
-  andreza   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  46 pts
-    artur   ◼◼◼ ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  22 pts
-   carlos   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  38 pts
-     cauã   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  46 pts
-     davi   ◼◼◼ ◼◼◼ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  20 pts
-    edson   ◼◼◼ ◼◼◼ ◼◼◼ ◻◻◻ ◻◻◻ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  34 pts
-     gian   ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  16 pts
-   rayane   ◼◼◼ ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  14 pts
-thiago b.   ◼◼◼ ◼◼◼ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  28 pts
-thiago m.   ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  00 pts
- vinicius   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻  46 pts
+ albérico   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◻◻  66 pts
+  andreza   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  80 pts
+    artur   ◼◼◼ ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◻  52 pts
+   carlos   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  72 pts
+     cauã   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◻◻  74 pts
+     davi   ◼◼◼ ◼◼◼ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  54 pts
+    edson   ◼◼◼ ◼◼◼ ◼◼◼ ◻◻◻ ◻◻◻ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◻◻  62 pts
+     gian   ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◻◻◻  42 pts
+   rayane   ◼◼◼ ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  48 pts
+thiago b.   ◼◼◼ ◼◼◼ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◻  58 pts
+ vinicius   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◻  76 pts
 ```
 <!-- painel-va2:end -->
 
