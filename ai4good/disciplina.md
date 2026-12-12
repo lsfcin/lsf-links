@@ -148,13 +148,13 @@ thiago b.   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼�
 > **git:** base git repo · **tex:** latex project · **mlp·c:** mlp git repo · **mlp·p:** mlp tech report · **arq·c:** arquitetura git repo · **arq·p:** arquitetura tech report · **arn·c:** arena git repo · **arn·p:** arena tech report · **enigmas:** 13 investigações em sala
 
 <!-- painel:dados-va2
-albérico: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvv-, pitch=vvvvvvvvvv--
+albérico: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvvvv
 andreza: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvvvv
 artur: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvvvv-
 carlos: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
-cauã: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvv-, pitch=vvvvvvvvvv--
+cauã: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvv--
 davi: brw=vvv, cmp=vvv, tec=vvv, flx=---, exp=---, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
-edson: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=vvvvvv, demo=vvvv-, pitch=vvvvvvvvvv--
+edson: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvvvv
 gian: brw=vvv, cmp=vvv, tec=---, flx=---, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvv---
 rayane: brw=vvv, cmp=---, tec=---, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
 thiago b.: brw=vvv, cmp=vvv, tec=---, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=------, demo=vvvv-, pitch=vvvvvvvvvvv-
@@ -163,13 +163,13 @@ vinicius: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem
 <!-- painel-va2:start -->
 ```text
             brw cmp tec flx exp sem1 sem2 sem3 artigo demo  pitch         nota 2
- albérico   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼◼◼ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◻◻  94 pts
+ albérico   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
   andreza   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
     artur   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◻  76 pts
    carlos   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  72 pts
-     cauã   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼◼◼ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◻◻  94 pts
+     cauã   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◻◻  96 pts
      davi   ◼◼◼ ◼◼◼ ◼◼◼ ◻◻◻ ◻◻◻ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  60 pts
-    edson   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◼◼◼◼◼◼ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◻◻  86 pts
+    edson   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◼◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  92 pts
      gian   ◼◼◼ ◼◼◼ ◻◻◻ ◻◻◻ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◻◻◻  60 pts
    rayane   ◼◼◼ ◻◻◻ ◻◻◻ ◻◻◻ ◻◻◻ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  56 pts
 thiago b.   ◼◼◼ ◼◼◼ ◻◻◻ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◻  78 pts
