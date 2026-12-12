@@ -116,32 +116,32 @@ para o agente que apoia um aluno desta disciplina:
 acompanhamento transparente dos itens de verificação (2 pontos por ◼). lista estritamente alfabética. ◻ é item ainda não verificado, não item zerado: entregou depois, vale o mesmo.
 
 <!-- painel:dados-va1
-albérico: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=-------------
-andreza: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=-------------
-artur: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=-------------
-carlos: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=-------------
-cauã: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=-------------
-davi: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=-------------
-edson: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=-------------
-gian: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=-------------
-rayane: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=-------------
-thiago b.: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=-------------
-vinicius: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=-------------
+albérico: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=vvvvvvvvvvvvv
+andreza: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=vvvvvvvvvvvvv
+artur: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
+carlos: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
+cauã: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=vvvvvvvvvvvvv
+davi: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
+edson: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
+gian: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
+rayane: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
+thiago b.: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
+vinicius: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
 -->
 <!-- painel-va1:start -->
 ```text
             git tex  mlp·c mlp·p arq·c arq·p arn·c arn·p enigmas        nota 1
- albérico   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻◻◻◻◻◻◻◻◻  74 pts
-  andreza   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻◻◻◻◻◻◻◻◻  74 pts
-    artur   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  44 pts
-   carlos   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  54 pts
-     cauã   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻◻◻◻◻◻◻◻◻  74 pts
-     davi   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  54 pts
-    edson   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  34 pts
-     gian   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  44 pts
-   rayane   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  54 pts
-thiago b.   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  54 pts
- vinicius   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻  34 pts
+ albérico   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
+  andreza   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
+    artur   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  70 pts
+   carlos   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  80 pts
+     cauã   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
+     davi   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  80 pts
+    edson   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  60 pts
+     gian   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  70 pts
+   rayane   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  80 pts
+thiago b.   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  80 pts
+ vinicius   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  60 pts
 ```
 <!-- painel-va1:end -->
 
