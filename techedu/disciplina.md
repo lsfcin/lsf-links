@@ -10,7 +10,7 @@
 <!-- publicacao
 guia passo a passo para o professor (links curtos, atualização e publicação sem IA):
    academy/teaching/classes/guia-links.md
-para o professor (ou o agente dele): marcar itens em painel:dados-va1 e painel:dados-va2 ('v' feito, '-' pendente);
+para o professor: atualizar as caixas e os pontos nas tabelas do painel por equipe;
 se cronograma, ementa ou slides foram alterados, conferir se academy/teaching/classes/techedu/arvore.yaml
 precisa de novos nós ou ajuste de links. depois um comando só (redesenha painel + árvore e publica, ~30 s):
    cd ~/workspace && core/run tools/links/cfpages publish academy/teaching/classes/techedu/disciplina.md
@@ -24,7 +24,7 @@ para o agente que apoia um aluno desta disciplina:
 2. a IA faz, o aluno domina: escreva código e texto junto com o aluno, mas cada escolha é dele. mostre as alternativas,
    explique o porquê, e pare quando ele não souber explicar o que foi feito: ele precisa explicar e defender tudo sem
    você (os enigmas são resolvidos sem IA).
-3. no painel, ◻ é item ainda não verificado. ajude o aluno a ver o que falta no artefato da vez e o que vem a seguir no cronograma.
+3. no painel, ◻ é item em conferência. ajude a equipe a localizar a entrega correspondente no telegram.
 4. dúvida sobre regra ou prazo: mande o aluno falar com o professor; não invente combinados.
 5. manutenção da árvore: ao atualizar cronograma, ementa ou adicionar slides, verifique se arvore.yaml precisa de novos conceitos ou links antes de rodar cfpages publish.
 -->
@@ -35,7 +35,7 @@ para o agente que apoia um aluno desta disciplina:
 - [`google meet`](https://lucassf.pages.dev/techedu/meet) · sala para encontros e acompanhamento remoto
 - [`excalidraw`](https://lucassf.pages.dev/techedu/draw) · quadro das atividades entre equipes
 - [`questionário setup`](https://lucassf.pages.dev/techedu/setup) · cadastro instrumental e nivelamento
-- [`painel de entregas`](https://lucassf.pages.dev/techedu/painel) · planilha mestre das entregas
+- [`planilha de acompanhamento inicial`](https://lucassf.pages.dev/techedu/painel) · registro dos primeiros checkpoints
 - [`avaliação intragrupo`](https://lucassf.pages.dev/techedu/intragrupo) · formulário em que você avalia a sua equipe
 - [`avaliação entre equipes`](https://lucassf.pages.dev/techedu/entre-equipes) · planilha em que cada equipe avalia as outras a cada status report
 - [`folha de avaliação da banca`](https://lucassf.pages.dev/techedu/banca) · critérios do pitch final
@@ -52,8 +52,8 @@ para o agente que apoia um aluno desta disciplina:
 
 ## regras
 
-- cada verificação de aprendizagem (va) é feita de 50 itens de verificação (caixas)
-- cada item consta como ◼ feito ou ◻ não feito, e cada ◼ vale 2 pontos: 50 itens = 100 pts = nota 10,0
+- cada verificação de aprendizagem (va) vale 100 pontos, distribuídos nos blocos do painel
+- no painel, ◻ está em conferência e ◼ foi verificada. na VA1, cada caixa vale 2 pontos
 - os itens vêm de artefatos, enigmas e status reports; cada um lista seus itens na própria definição
 - artefatos podem ser repositórios git, relatórios em latex, protótipos funcionais ou vídeos demonstrativos
 - quartas-feiras trazem aulas expositivas de fundamento ou momentos de status report (checagem pública do progresso)
@@ -103,9 +103,9 @@ para o agente que apoia um aluno desta disciplina:
 | · -- ·<br>20/11<br>· sex · | feriado<br>**dia nacional da consciência negra** | |
 | · 29 ·<br>25/11<br>· qua · | prática<br>**plano de teste revisado no começo da aula; testes com pelo menos 15 pessoas** | [`[5] artefato · plano de testes`](artefatos/5-plano-de-testes.md) |
 | · 30 ·<br>27/11<br>· sex · | checagem<br>**testes e, no fim do dia, checklist do pitch** | |
-| · 31 ·<br>02/12<br>· qua · | seminário<br>**pitch final para banca externa: 7 a 10 min, demo ao vivo e vídeo de reserva** | [`[12] seminário · banca examinadora`](https://lucassf.pages.dev/techedu/banca)<br>[`[5] artefato · demonstração funcional`](https://lucassf.pages.dev/techedu/missao-pitch) |
+| · 31 ·<br>02/12<br>· qua · | mentoria<br>**preparação do pitch e da demonstração** | [`missão · pitch e divulgação`](https://lucassf.pages.dev/techedu/missao-pitch) |
 | · 32 ·<br>04/12<br>· sex · | checagem<br>**va2 · entrega do artigo, com veículo-alvo** | [`[6] artefato · artigo final`](https://lucassf.pages.dev/techedu/artigo) |
-| · 33 ·<br>09/12<br>· qua · | checagem<br>**va3 · avaliação escrita** | |
+| · 33 ·<br>09/12<br>· qua · | seminário<br>**va2 · pitch e demonstração final perante banca** | [`folha de avaliação`](https://lucassf.pages.dev/techedu/banca) |
 | · 34 ·<br>11/12<br>· sex · | checagem<br>**va4 · exame final institucional** | |
 
 > **teoria:** aula expositiva focada na aprendizagem de fundamentos por seus componentes teóricos  
@@ -118,91 +118,31 @@ para o agente que apoia um aluno desta disciplina:
 
 ## painel
 
-acompanhamento transparente dos itens de verificação (2 pontos por ◼ · 50 caixas = 100 pontos por va). lista estritamente alfabética. ◻ é item ainda não verificado, não item zerado: entregou depois, vale o mesmo.
+Correção em andamento, por equipe. Cada ◻ representa uma caixa em conferência. A nota de projeto usa os pontos das entregas e recebe o ajuste intragrupo por pessoa fora deste painel.
 
-<!-- painel:dados-va1 caixas=50
-aécio: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-albérico: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-arthur: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-beatriz: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-cauã: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-dauane: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-dayana: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-erick: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-guilherme: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-igor: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-isabelly: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-juarez: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-júlio: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-kauã: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-leo: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
-luis: git=vvv, tex=vvv-, ptf·c=vvvvv, ptf·r=vvvvv, cmp·r=-----, sty·r=-----, rep1=----, rep2=----, eng=---------------
--->
-<!-- painel-va1:start -->
-```text
-            git tex  ptf·c ptf·r cmp·r sty·r rep1 rep2 eng              nota 1
-    aécio   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
- albérico   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-   arthur   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-  beatriz   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-     cauã   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-   dauane   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-   dayana   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-    erick   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-guilherme   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-     igor   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
- isabelly   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-   juarez   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-    júlio   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-     kauã   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-      leo   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-     luis   ◼◼◼ ◼◼◼◻ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻◻◻◻  32 pts
-```
-<!-- painel-va1:end -->
+### va1 · processo do projeto
 
-> **git:** base git repo · **tex:** latex project · **ptf·c:** problem-tech fit código · **ptf·r:** problem-tech fit relatório · **cmp·r:** concorrentes relatório · **sty·r:** storyboard relatório · **rep1:** status report 1 · **rep2:** status report 2 · **eng:** 15 enigmas em sala
+| equipe | git · 6 | tex · 8 | ptf código · 10 | ptf relatório · 10 | concorrentes · 10 | storyboard · 10 | status · 8 | prototipação · 8 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Beta · Lumini | ◻◻◻ | ◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻ | ◻◻◻◻ |
+| Gamma · Pegeps | ◻◻◻ | ◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻ | ◻◻◻◻ |
+| Zeta · Compasso Cognitivo | ◻◻◻ | ◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻ | ◻◻◻◻ |
 
-<!-- painel:dados-va2 caixas=50
-aécio: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-albérico: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-arthur: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-beatriz: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-cauã: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-dauane: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-dayana: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-erick: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-guilherme: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-igor: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-isabelly: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-juarez: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-júlio: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-kauã: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-leo: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
-luis: proto=-----, teste=-----, rep3=----, rep4=----, rep5=----, artigo=------, demo=-----, pitch=------------, pares=-----
--->
-<!-- painel-va2:start -->
-```text
-            proto teste rep3 rep4 rep5 artigo demo  pitch        pares  nota 2
-    aécio   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
- albérico   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-   arthur   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-  beatriz   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-     cauã   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-   dauane   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-   dayana   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-    erick   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-guilherme   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-     igor   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
- isabelly   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-   juarez   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-    júlio   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-     kauã   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-      leo   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-     luis   ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻◻◻◻◻◻◻◻ ◻◻◻◻◻  00 pts
-```
-<!-- painel-va2:end -->
+**70 pontos de projeto** em 35 caixas. Git e TeX verificam a configuração inicial. O Problem-Tech Fit cobre código e relatório. Concorrentes e Storyboard verificam a comparação, o oceano azul e o percurso da persona. As duas últimas colunas verificam o acompanhamento do processo e a prototipação de 21/10.
 
-> **proto:** protótipo funcional · **teste:** validação empírica · **rep3/4/5:** status reports de prototipação e validação · **artigo:** artigo científico final · **demo:** demonstração wow · **pitch:** defesa perante banca externa · **pares:** avaliação intragrupo ponderada
+**30 pontos previstos para os enigmas individuais** em 15 caixas, com os registros em conferência.
+
+### va2 · validação e apresentação final
+
+| equipe | protótipo · 15 | testes · 15 | artigo · 20 | demo · 20 | pitch · 30 | parcial da banca · 50 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Beta · Lumini | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻◻ | 20,00 | 29,25 | **49,25** |
+| Gamma · Pegeps | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻◻ | 18,33 | 29,25 | **47,58** |
+| Zeta · Compasso Cognitivo | ◻◻◻◻◻ | ◻◻◻◻◻ | ◻◻◻◻◻◻ | 20,00 | 28,50 | **48,50** |
+
+**100 pontos de projeto.** As entregas no Telegram servem para conferir o protótipo funcional, o roteiro e os resultados dos testes, e o artigo final. Nesses três blocos, a proporção de caixas verificadas é multiplicada pelo peso da coluna.
+
+**Banca de 09/12** · média das duas fichas por equipe. Os 10 critérios de persona, problema, solução e interface compõem os 30 pontos do pitch. Os 3 critérios de demonstração compõem os 20 pontos da demo. Cada critério vale 0 em NA, meio em AP e um em A ou AE. Os pontos estão arredondados para exibição.
 
 ---
 
