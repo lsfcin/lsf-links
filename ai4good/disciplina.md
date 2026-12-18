@@ -119,7 +119,7 @@ acompanhamento transparente dos itens de verificação (2 pontos por ◼). lista
 albérico: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=vvvvvvvvvvvvv
 andreza: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=vvvvvvvvvvvvv
 artur: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
-carlos: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
+carlos: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=vvvvvvvvvvvvv
 cauã: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=vvvvvvvvvvvvv
 davi: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
 edson: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=-----, arn·c=vvvvv, arn·p=-----, enigmas=vvvvvvvvvvvvv
@@ -134,7 +134,7 @@ vinicius: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=--
  albérico   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
   andreza   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
     artur   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  70 pts
-   carlos   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  80 pts
+   carlos   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
      cauã   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
      davi   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  80 pts
     edson   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◻◻◻◻◻ ◻◻◻◻◻ ◼◼◼◼◼ ◻◻◻◻◻ ◼◼◼◼◼◼◼◼◼◼◼◼◼  70 pts
@@ -151,7 +151,7 @@ thiago b.   ◼◼◼ ◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼�
 albérico: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvvvv
 andreza: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvvvv
 artur: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvvvv-
-carlos: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
+carlos: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvvvv
 cauã: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvv--
 davi: brw=vvv, cmp=vvv, tec=vvv, flx=---, exp=---, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
 edson: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvvvv
@@ -166,7 +166,7 @@ vinicius: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem
  albérico   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
   andreza   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
     artur   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◻ ◼◼◼◼◼◼◼◼◼◼◼◻  76 pts
-   carlos   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  72 pts
+   carlos   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼ 100 pts
      cauã   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼ ◼◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◻◻  96 pts
      davi   ◼◼◼ ◼◼◼ ◼◼◼ ◻◻◻ ◻◻◻ ◼◼◼◼ ◻◻◻◻ ◻◻◻◻ ◻◻◻◻◻◻ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  60 pts
     edson   ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼ ◼◼◼◼ ◼◼◼◼ ◻◻◻◻ ◼◼◼◼◼◼ ◼◼◼◼◼ ◼◼◼◼◼◼◼◼◼◼◼◼  92 pts
