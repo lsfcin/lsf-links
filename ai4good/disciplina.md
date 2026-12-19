@@ -124,7 +124,7 @@ cauã: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv
 davi: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
 edson: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=-----, arn·c=vvvvv, arn·p=-----, enigmas=vvvvvvvvvvvvv
 gian: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
-rayane: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
+rayane: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=-----, enigmas=vvvvvvvvvvvvv
 thiago b.: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=vvvvv, arq·p=vvvvv, arn·c=vvvvv, arn·p=vvvvv, enigmas=vvvvvvvvvvvvv
 vinicius: git=vvv, tex=vvvv, mlp·c=vvvvv, mlp·p=vvvvv, arq·c=-----, arq·p=-----, arn·c=-----, arn·p=-----, enigmas=vvvvvvvvvvvvv
 -->
