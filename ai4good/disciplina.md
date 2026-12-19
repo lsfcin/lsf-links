@@ -156,7 +156,7 @@ cauã: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=v
 davi: brw=vvv, cmp=vvv, tec=vvv, flx=---, exp=---, sem1=vvvv, sem2=----, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
 edson: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=vvvvvv, demo=vvvvv, pitch=vvvvvvvvvvvv
 gian: brw=vvv, cmp=vvv, tec=---, flx=---, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvv-, pitch=vvvvvvvvv---
-rayane: brw=vvv, cmp=---, tec=---, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
+rayane: brw=vvv, cmp=vvv, tec=---, flx=---, exp=---, sem1=vvvv, sem2=vvvv, sem3=----, artigo=------, demo=vvvvv, pitch=vvvvvvvvvvvv
 thiago b.: brw=vvv, cmp=vvv, tec=---, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=------, demo=vvvv-, pitch=vvvvvvvvvvv-
 vinicius: brw=vvv, cmp=vvv, tec=vvv, flx=vvv, exp=vvv, sem1=vvvv, sem2=vvvv, sem3=vvvv, artigo=vvvvvv, demo=vvvv-, pitch=vvvvvvvvvvv-
 -->
